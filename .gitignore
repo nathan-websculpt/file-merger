@@ -1,0 +1,83 @@
+# Build directories
+build/
+*/build/
+*/*/build/
+
+# Compiled object files
+*.o
+*.ko
+*.obj
+*.elf
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Compiled shared libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables
+file_merger
+*.exe
+*.out
+*.app
+
+# CMake build system
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# CTK (CMake Test) files
+CTestTestfile.cmake
+Testing/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Package files
+*.deb
+*.rpm
+*.tar.gz
+*.zip
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Local installation
+/usr/local/bin/file_merger
+
+# Documentation
+*.pdf
+*.doc
+*.docx
+
+# Backup files
+*.*~
+*.bak
+
+main
+file_merger
+
+notes.md
+notesTwo.md
